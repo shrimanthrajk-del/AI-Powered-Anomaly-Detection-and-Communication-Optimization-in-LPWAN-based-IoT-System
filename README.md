@@ -57,8 +57,7 @@ LPWAN-GRU/
 The model effectively learns communication patterns, demonstrates stable training and validation performance, handles a large output space of 4605 symbols, and remains suitable for anomaly detection despite a moderate accuracy of around 28%, with further improvements planned as part of ongoing development.
 
 ## Dataset
-Due to size constraints, the dataset is hosted externally:
-https://drive.google.com/drive/folders/1aGqEdRtFPELTTzuBT_bvc5JWgqH8KLjq?usp=drive_link
+Used CICIOT dataset and generated a synthetic test and training dataset from it for experimentation.
 
 ## Conclusion
 This project demonstrates an efficient approach for anomaly detection in LPWAN IoT systems using GRU-based sequence modeling.
