@@ -1,7 +1,6 @@
 ## Overview
 This project implements a lightweight anomaly detection system for LPWAN-based IoT networks using a GRU (Gated Recurrent Unit) model. It processes network traffic data, converts it into symbolic sequences, and detects anomalies by learning and predicting communication patterns.
 
-⚠️ This project is currently a work in progress.
 
 ## Features
 * Symbolic representation of network traffic data
@@ -62,4 +61,4 @@ Due to size constraints, the dataset is hosted externally:
 https://drive.google.com/drive/folders/1aGqEdRtFPELTTzuBT_bvc5JWgqH8KLjq?usp=drive_link
 
 ## Conclusion
-This project demonstrates an efficient approach for anomaly detection in LPWAN IoT systems using GRU-based sequence modeling, while ongoing improvements are being made as part of its development
+This project demonstrates an efficient approach for anomaly detection in LPWAN IoT systems using GRU-based sequence modeling.
